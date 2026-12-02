@@ -1,6 +1,6 @@
 services:
   pi:
-    image: run-pi-in-container:2026-11-21
+    image: run-pi-in-container:2026-12-02
     container_name: pi-coding-agent
     stdin_open: true
     tty: true
